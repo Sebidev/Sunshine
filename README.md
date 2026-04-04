@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Fork form <a>https://github.com/LizardByte/Sunshine</a></h1>
+  <h1>Fork form <a href="https://github.com/LizardByte/Sunshine">LizardByte/Sunshine</a></h1>
   <br>
   <br>
   <img src="sunshine.png"  alt="Sunshine icon"/>
